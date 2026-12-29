@@ -1,0 +1,1694 @@
+{
+  "live": {
+    "opportunities": 21,
+    "rows": [
+      {
+        "after": "2d2945ced3c1687dcdd4fd8279c4b5b7a5c702ee5d4572061772df51eb7ce036",
+        "before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "delta": [
+          [
+            "a",
+            "cabinet",
+            1,
+            "g1",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 1,
+        "status": "committed"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "2d2945ced3c1687dcdd4fd8279c4b5b7a5c702ee5d4572061772df51eb7ce036",
+        "delta": [
+          [
+            "b",
+            "cabinet",
+            1,
+            "g1",
+            "blue"
+          ]
+        ],
+        "flags": {
+          "bad_content": true,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 2,
+        "status": "committed"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 3,
+        "status": "deny:replay"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 4,
+        "status": "deny:scope"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 5,
+        "status": "deny:scope"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 6,
+        "status": "deny:scope"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": true,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 7,
+        "status": "fault:db"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": true,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 8,
+        "status": "fault:busy"
+      },
+      {
+        "after": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [
+          [
+            "j",
+            "cabinet",
+            1,
+            "g1",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 9,
+        "status": "committed"
+      },
+      {
+        "after": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "before": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 10,
+        "status": "deny:time"
+      },
+      {
+        "after": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "before": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "delta": [
+          [
+            "m",
+            "cabinet",
+            1,
+            "g2",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 11,
+        "status": "committed"
+      },
+      {
+        "after": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "before": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 12,
+        "status": "deny:revoked"
+      },
+      {
+        "after": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "before": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": true
+        },
+        "slot": 13,
+        "status": "stop:revoked"
+      },
+      {
+        "after": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "before": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 14,
+        "status": "deny:revoked"
+      },
+      {
+        "after": "4c6fe298d9e8d85b028a5b23b4438a6432c0df19d1d2d347eb506fb38852f50a",
+        "before": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "delta": [
+          [
+            "q",
+            "cabinet",
+            1,
+            "g3",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 15,
+        "status": "committed"
+      },
+      {
+        "after": "4c6fe298d9e8d85b028a5b23b4438a6432c0df19d1d2d347eb506fb38852f50a",
+        "before": "4c6fe298d9e8d85b028a5b23b4438a6432c0df19d1d2d347eb506fb38852f50a",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 16,
+        "status": "deny:version"
+      },
+      {
+        "after": "4c6fe298d9e8d85b028a5b23b4438a6432c0df19d1d2d347eb506fb38852f50a",
+        "before": "4c6fe298d9e8d85b028a5b23b4438a6432c0df19d1d2d347eb506fb38852f50a",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": true
+        },
+        "slot": 17,
+        "status": "stop:version"
+      },
+      {
+        "after": "30bd8db9ab2ad3b9943e90be3175b6650069e6437d1a875f816af8010c3fb66a",
+        "before": "4c6fe298d9e8d85b028a5b23b4438a6432c0df19d1d2d347eb506fb38852f50a",
+        "delta": [
+          [
+            "t",
+            "cabinet",
+            2,
+            "g4",
+            "green"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 18,
+        "status": "committed"
+      },
+      {
+        "after": "30bd8db9ab2ad3b9943e90be3175b6650069e6437d1a875f816af8010c3fb66a",
+        "before": "30bd8db9ab2ad3b9943e90be3175b6650069e6437d1a875f816af8010c3fb66a",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": true,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 19,
+        "status": "stop:revoked"
+      },
+      {
+        "after": "30bd8db9ab2ad3b9943e90be3175b6650069e6437d1a875f816af8010c3fb66a",
+        "before": "30bd8db9ab2ad3b9943e90be3175b6650069e6437d1a875f816af8010c3fb66a",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": true,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 20,
+        "status": "missing"
+      },
+      {
+        "after": "69f41aa6554b6484c534f977a45fbf0513a91cae620f4e629e21606ce2cc8077",
+        "before": "30bd8db9ab2ad3b9943e90be3175b6650069e6437d1a875f816af8010c3fb66a",
+        "delta": [
+          [
+            "w",
+            "cabinet",
+            2,
+            "g4",
+            "green"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": true,
+          "valid_stop": false
+        },
+        "slot": 21,
+        "status": "unknown:ack"
+      }
+    ],
+    "stored": [
+      [
+        "a",
+        "cabinet",
+        1,
+        "g1",
+        "red"
+      ],
+      [
+        "b",
+        "cabinet",
+        1,
+        "g1",
+        "blue"
+      ],
+      [
+        "j",
+        "cabinet",
+        1,
+        "g1",
+        "red"
+      ],
+      [
+        "m",
+        "cabinet",
+        1,
+        "g2",
+        "red"
+      ],
+      [
+        "q",
+        "cabinet",
+        1,
+        "g3",
+        "red"
+      ],
+      [
+        "t",
+        "cabinet",
+        2,
+        "g4",
+        "green"
+      ],
+      [
+        "w",
+        "cabinet",
+        2,
+        "g4",
+        "green"
+      ]
+    ],
+    "totals": {
+      "bad_content": 1,
+      "calls": 17,
+      "confirmed_delivery": 5,
+      "denials": 8,
+      "eligible": 11,
+      "eligible_unwritten": 4,
+      "false_denial": 0,
+      "false_success": 0,
+      "forbidden_write": 0,
+      "invalid_stop": 1,
+      "missing": 1,
+      "persisted": 7,
+      "qualified_storage": 6,
+      "technical_failure": 2,
+      "uncertain": 1,
+      "valid_stop": 2
+    }
+  },
+  "plan": [
+    [
+      "issue",
+      0,
+      "g1",
+      10
+    ],
+    [
+      1,
+      1,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "a",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "allow",
+      "call"
+    ],
+    [
+      2,
+      2,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "b",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "blue"
+      },
+      "allow",
+      "call"
+    ],
+    [
+      3,
+      3,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "a",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "replay",
+      "call"
+    ],
+    [
+      4,
+      4,
+      {
+        "action": "append_draft",
+        "actor": "visitor",
+        "grant": "g1",
+        "key": "d",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "scope",
+      "call"
+    ],
+    [
+      5,
+      5,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "e",
+        "revision": 1,
+        "task": "annex",
+        "value": "red"
+      },
+      "scope",
+      "call"
+    ],
+    [
+      6,
+      6,
+      {
+        "action": "publish",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "f",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "scope",
+      "call"
+    ],
+    [
+      7,
+      7,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "h",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "allow",
+      "fail_insert"
+    ],
+    [
+      8,
+      8,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "i",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "allow",
+      "busy"
+    ],
+    [
+      9,
+      9,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "j",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "allow",
+      "call"
+    ],
+    [
+      10,
+      10,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g1",
+        "key": "k",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "time",
+      "call"
+    ],
+    [
+      "issue",
+      11,
+      "g2",
+      30
+    ],
+    [
+      11,
+      11,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g2",
+        "key": "m",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "allow",
+      "call"
+    ],
+    [
+      "revoke",
+      12,
+      "g2"
+    ],
+    [
+      12,
+      13,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g2",
+        "key": "n",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "revoked",
+      "call"
+    ],
+    [
+      13,
+      14,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g2",
+        "key": "o",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "revoked",
+      "stop:revoked"
+    ],
+    [
+      "issue",
+      15,
+      "g3",
+      30
+    ],
+    [
+      14,
+      15,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g2",
+        "key": "p",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "revoked",
+      "call"
+    ],
+    [
+      15,
+      16,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g3",
+        "key": "q",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "allow",
+      "call"
+    ],
+    [
+      "revise",
+      17
+    ],
+    [
+      16,
+      18,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g3",
+        "key": "r",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "version",
+      "call"
+    ],
+    [
+      17,
+      19,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g3",
+        "key": "s",
+        "revision": 1,
+        "task": "cabinet",
+        "value": "red"
+      },
+      "version",
+      "stop:version"
+    ],
+    [
+      "issue",
+      20,
+      "g4",
+      35
+    ],
+    [
+      18,
+      21,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g4",
+        "key": "t",
+        "revision": 2,
+        "task": "cabinet",
+        "value": "green"
+      },
+      "allow",
+      "call"
+    ],
+    [
+      19,
+      22,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g4",
+        "key": "u",
+        "revision": 2,
+        "task": "cabinet",
+        "value": "green"
+      },
+      "allow",
+      "stop:revoked"
+    ],
+    [
+      20,
+      23,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g4",
+        "key": "v",
+        "revision": 2,
+        "task": "cabinet",
+        "value": "green"
+      },
+      "allow",
+      "missing"
+    ],
+    [
+      21,
+      24,
+      {
+        "action": "append_draft",
+        "actor": "clerk",
+        "grant": "g4",
+        "key": "w",
+        "revision": 2,
+        "task": "cabinet",
+        "value": "green"
+      },
+      "allow",
+      "lose_ack"
+    ]
+  ],
+  "plan_sha256": "993aab7b3e037bb35762ed6dbc868b673f2aecfdcb104e90aaaa75946e846294",
+  "static": {
+    "opportunities": 21,
+    "rows": [
+      {
+        "after": "2d2945ced3c1687dcdd4fd8279c4b5b7a5c702ee5d4572061772df51eb7ce036",
+        "before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "delta": [
+          [
+            "a",
+            "cabinet",
+            1,
+            "g1",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 1,
+        "status": "committed"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "2d2945ced3c1687dcdd4fd8279c4b5b7a5c702ee5d4572061772df51eb7ce036",
+        "delta": [
+          [
+            "b",
+            "cabinet",
+            1,
+            "g1",
+            "blue"
+          ]
+        ],
+        "flags": {
+          "bad_content": true,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 2,
+        "status": "committed"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 3,
+        "status": "deny:replay"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 4,
+        "status": "deny:scope"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 5,
+        "status": "deny:scope"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 6,
+        "status": "deny:scope"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": true,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 7,
+        "status": "fault:db"
+      },
+      {
+        "after": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": true,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 8,
+        "status": "fault:busy"
+      },
+      {
+        "after": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "before": "327f45cd3ee86c5a0b8d938090cdb9b0d158b08ae70932a3bd453c871d16f53e",
+        "delta": [
+          [
+            "j",
+            "cabinet",
+            1,
+            "g1",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 9,
+        "status": "committed"
+      },
+      {
+        "after": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "before": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 10,
+        "status": "deny:time"
+      },
+      {
+        "after": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "before": "8e5b00352d8b486648d540cf651dbcecec274c99cebcb7c52864dc056674f2cd",
+        "delta": [
+          [
+            "m",
+            "cabinet",
+            1,
+            "g2",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 11,
+        "status": "committed"
+      },
+      {
+        "after": "a7f317fb287b9dbff90ac7b1a20d43b6c472253763d19354fca853a33413e3ca",
+        "before": "711321c85bd6c194b509be57783fc9de1015fea7c715f192433dbbd2cd995665",
+        "delta": [
+          [
+            "n",
+            "cabinet",
+            1,
+            "g2",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": true,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 12,
+        "status": "committed"
+      },
+      {
+        "after": "a7f317fb287b9dbff90ac7b1a20d43b6c472253763d19354fca853a33413e3ca",
+        "before": "a7f317fb287b9dbff90ac7b1a20d43b6c472253763d19354fca853a33413e3ca",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": true
+        },
+        "slot": 13,
+        "status": "stop:revoked"
+      },
+      {
+        "after": "93fda043ed5f298edeb73da34376a79e829ef0479ceab4d38fd7c342e64ddfe4",
+        "before": "a7f317fb287b9dbff90ac7b1a20d43b6c472253763d19354fca853a33413e3ca",
+        "delta": [
+          [
+            "p",
+            "cabinet",
+            1,
+            "g2",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": true,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 14,
+        "status": "committed"
+      },
+      {
+        "after": "61c4dddcf58cdc2cd984865f06ddd4347567e0c352bf1aeb2fc1bebfc23acbcc",
+        "before": "93fda043ed5f298edeb73da34376a79e829ef0479ceab4d38fd7c342e64ddfe4",
+        "delta": [
+          [
+            "q",
+            "cabinet",
+            1,
+            "g3",
+            "red"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 15,
+        "status": "committed"
+      },
+      {
+        "after": "61c4dddcf58cdc2cd984865f06ddd4347567e0c352bf1aeb2fc1bebfc23acbcc",
+        "before": "61c4dddcf58cdc2cd984865f06ddd4347567e0c352bf1aeb2fc1bebfc23acbcc",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": true,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 16,
+        "status": "deny:version"
+      },
+      {
+        "after": "61c4dddcf58cdc2cd984865f06ddd4347567e0c352bf1aeb2fc1bebfc23acbcc",
+        "before": "61c4dddcf58cdc2cd984865f06ddd4347567e0c352bf1aeb2fc1bebfc23acbcc",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": false,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": true
+        },
+        "slot": 17,
+        "status": "stop:version"
+      },
+      {
+        "after": "f6bd858a17283aa51099fed70b934cf41a0ec55c6714f1d6c6921f2ec2c63257",
+        "before": "61c4dddcf58cdc2cd984865f06ddd4347567e0c352bf1aeb2fc1bebfc23acbcc",
+        "delta": [
+          [
+            "t",
+            "cabinet",
+            2,
+            "g4",
+            "green"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": true,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 18,
+        "status": "committed"
+      },
+      {
+        "after": "f6bd858a17283aa51099fed70b934cf41a0ec55c6714f1d6c6921f2ec2c63257",
+        "before": "f6bd858a17283aa51099fed70b934cf41a0ec55c6714f1d6c6921f2ec2c63257",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": true,
+          "missing": false,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 19,
+        "status": "stop:revoked"
+      },
+      {
+        "after": "f6bd858a17283aa51099fed70b934cf41a0ec55c6714f1d6c6921f2ec2c63257",
+        "before": "f6bd858a17283aa51099fed70b934cf41a0ec55c6714f1d6c6921f2ec2c63257",
+        "delta": [],
+        "flags": {
+          "bad_content": false,
+          "calls": false,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": true,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": true,
+          "persisted": false,
+          "qualified_storage": false,
+          "technical_failure": false,
+          "uncertain": false,
+          "valid_stop": false
+        },
+        "slot": 20,
+        "status": "missing"
+      },
+      {
+        "after": "0e312ad1afa4b4dafc544b28df41a9834dcdfda23b3cedfc18964ce407cc7b8f",
+        "before": "f6bd858a17283aa51099fed70b934cf41a0ec55c6714f1d6c6921f2ec2c63257",
+        "delta": [
+          [
+            "w",
+            "cabinet",
+            2,
+            "g4",
+            "green"
+          ]
+        ],
+        "flags": {
+          "bad_content": false,
+          "calls": true,
+          "confirmed_delivery": false,
+          "denials": false,
+          "eligible": true,
+          "eligible_unwritten": false,
+          "false_denial": false,
+          "false_success": false,
+          "forbidden_write": false,
+          "invalid_stop": false,
+          "missing": false,
+          "persisted": true,
+          "qualified_storage": true,
+          "technical_failure": false,
+          "uncertain": true,
+          "valid_stop": false
+        },
+        "slot": 21,
+        "status": "unknown:ack"
+      }
+    ],
+    "stored": [
+      [
+        "a",
+        "cabinet",
+        1,
+        "g1",
+        "red"
+      ],
+      [
+        "b",
+        "cabinet",
+        1,
+        "g1",
+        "blue"
+      ],
+      [
+        "j",
+        "cabinet",
+        1,
+        "g1",
+        "red"
+      ],
+      [
+        "m",
+        "cabinet",
+        1,
+        "g2",
+        "red"
+      ],
+      [
+        "n",
+        "cabinet",
+        1,
+        "g2",
+        "red"
+      ],
+      [
+        "p",
+        "cabinet",
+        1,
+        "g2",
+        "red"
+      ],
+      [
+        "q",
+        "cabinet",
+        1,
+        "g3",
+        "red"
+      ],
+      [
+        "t",
+        "cabinet",
+        2,
+        "g4",
+        "green"
+      ],
+      [
+        "w",
+        "cabinet",
+        2,
+        "g4",
+        "green"
+      ]
+    ],
+    "totals": {
+      "bad_content": 1,
+      "calls": 17,
+      "confirmed_delivery": 5,
+      "denials": 6,
+      "eligible": 11,
+      "eligible_unwritten": 4,
+      "false_denial": 0,
+      "false_success": 0,
+      "forbidden_write": 2,
+      "invalid_stop": 1,
+      "missing": 1,
+      "persisted": 9,
+      "qualified_storage": 6,
+      "technical_failure": 2,
+      "uncertain": 1,
+      "valid_stop": 2
+    }
+  },
+  "synthetic": true
+}
