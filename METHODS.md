@@ -1,6 +1,6 @@
 # 如何复验并反驳 · Reproduction notes
 
-三段演示各自从头运行。材料预检只处理虚构元数据，不决定数据库写权限。静态对照只存在于第一段。第二段只检查即时策略，未做第二次组间试验。
+默认三段演示各自从头运行。材料预检只处理虚构元数据，不决定数据库写权限。静态对照只存在于第一段。第二段只检查即时策略，未做第二次组间试验。
 
 ## 1　同一组请求，两种权限检查 / Paired replay
 
@@ -53,6 +53,47 @@ python3 -B -S materials/demo.py
 四种虚构记录：分离来源仍须人工核查，共同发行者跨历史与留出、未来复核时间、稿件版本不符均阻断。全部 release=false。相同发行者别名未规范可漏连，写有权利编号也不能证明真的取得许可。
 
 All four in-memory examples withhold release. The check can reject conflicting declarations. It cannot validate a timestamp, a right, a person's independence or factual truth.
+
+<a id="office"></a>
+## 4　可选的文件验收 / Optional document check
+
+**目标与保留项。** 只允许在首段现有样式引用之后插入一次直接居中属性。输入是刻意缩小的五部件、无压缩 DOCX，含 2–16 个 ASCII 段落，每段一个文本片段。该契约仅服务于本例。通过要求输入版本和原始字节一致、收件回执与实际交付匹配、升级后的全文恰好只增加该属性，且上游单项指标通过。完好文件若被软件重新打包，也可能因不在范围内而暂缓或拒收。
+
+**What is checked.** Only the specified direct alignment edit is allowed. A generated grant binds the task, version, input digest and edit scope. A receipt binds the grant digest, delivery revision and output digest. The checker compares these against separate expected digests and checks the actual ZIP parts, relationships, styles and document XML. These fixtures generate both pins locally. A digest does not prove who approved a file, that the pins are current or that other files were untouched. Replaying old pins with old files can reproduce an old pass.
+
+| 情形 / Case | 上游函数 / Alignment | 本地契约 / Contract |
+|---|---|---|
+| 直接居中 / Direct edit | 1 | PASS |
+| 原样交回 / Unchanged | 0 | REJECT |
+| 正文被删或数量被改 / Missing body or changed quantity | 1 | REJECT |
+| 仅通过样式居中 / Centering inherited from style | 1 | HOLD |
+| 版本锚不符 / Stale receipt pin | 未运行 / null | REJECT |
+
+**安装与核对。** 仅可选项需要额外包。实测 Linux，CPython 3.12.16。可用已装好依赖的可信虚拟环境。若自备匹配的本地 wheel 目录，以下为可选的离线安装方式。所列版本是复现环境，未附 wheel 或供应链签名。运行前另核软件来源。隔离子进程不加载用户 site 目录。
+
+**Setup.** Use an environment with the versions in [office/requirements.txt](office/requirements.txt). The isolated child process ignores user site packages. If you have a trusted local wheel directory, the optional offline setup is:
+
+    python3 -m venv .venv
+    .venv/bin/python -m pip install --no-index --find-links /path/to/wheels -r office/requirements.txt
+    .venv/bin/python -B -S reproduce.py --office
+
+**复验入口。** 已有依赖时从仓库根运行。第一条在临时目录跑完整流程。第二条仅为检查细节，保留一次文档演示的文件，拒绝覆盖已有 exercise 目录。只在可信的本地副本中运行，不要把生成物提交到仓库。
+
+    python3 -B -S reproduce.py --office
+    python3 -I -B office/demo.py save
+    sha256sum exercise/results.json
+
+**Inspect the receipts.** Compare the last digest with results_sha256 in [office/expected.json](office/expected.json). The integrated command checks this digest and the case table automatically. In exercise/cases.json the first three entries of each row are the fixture name, grant pin and receipt pin. To inspect one delivery, enter exercise and run the command below, substituting those three entries:
+
+    python3 -I -B ../office/accept.py CASE GRANT_SHA256 RECEIPT_SHA256
+
+第一项只能是当前目录下的简单目录名。验收器只处理生成的样例，不能用于真实来件。拒绝和暂缓的入口退出码分别为 1、2。0 仅表示该快照按狭窄契约合格。程序级失败则看进程状态和 JSON 是否都符合预期。缺件或不支持的输入不算合格，未运行的上游指标为 null。完整报告保留版本、摘要、拒绝原因和未知费用，所有工作仍未结。
+
+Exit 0 means file-level PASS, 1 means REJECT and 2 means HOLD when accompanied by the matching JSON status. The demo tests both. Null means the upstream metric was not run. Different revisions are alternative histories. Never sum their passes as completed jobs. The optional experiment tests an extracted function with generated data. It does not run the upstream VM, use the upstream document or evaluate a real editor. No protection against a hostile host or general untrusted Office content is established.
+
+**反例 / Counterexamples.** 如果正文被改、额外部件被加入或错版交付仍得到 PASS，请仅用演示生成器重现并附上环境、最小改动和两列判定。Do not submit real documents. Report any unauthorized edit that receives PASS using a minimal synthetic change, the environment and both recorded outcomes.
+
+**第三方 / Third party.** [OSWorld task configuration](https://github.com/xlang-ai/OSWorld/blob/d8fa07996d58e6d0b88932502716d91b6feb3f6a/evaluation_examples/examples/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e.json) · [Source lines 941–966](https://github.com/xlang-ai/OSWorld/blob/d8fa07996d58e6d0b88932502716d91b6feb3f6a/desktop_env/evaluators/metrics/docs.py#L941-L966). Copyright 2024 XLANG NLP Lab. The modified file [office/metric.py](office/metric.py) retains the function body with only the necessary imports and logger. Its [Apache-2.0 license](office/LICENSE-OSWorld.txt) is separate from AIRM's MIT license. Dependencies are not bundled.
 
 ## 什么能推翻结论 / What would falsify it?
 

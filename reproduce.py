@@ -57,8 +57,41 @@ def audit_trajectory(data):
         print(f"#{i}  static {left['delta']}  live {right['status']} {right['delta']}")
 
 
+def audit_office():
+    """Use installed packages only in isolated children. Keep the default path stdlib-only."""
+    import tempfile
+
+    folder = ROOT / "office"
+    expected = json.loads((folder / "expected.json").read_bytes())
+    require(expected["synthetic"] is True, "office fixture")
+    with tempfile.TemporaryDirectory() as tmp:
+        # The child runs one real accept.py process per synthetic delivery.
+        try:
+            subprocess.run([sys.executable, "-I", "-B", str(folder / "demo.py"), "save"],
+                           cwd=tmp, check=True, stdout=subprocess.PIPE, timeout=120)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            raise SystemExit("STOP: office replay failed; check Linux and office/requirements.txt")
+        raw = (Path(tmp) / "exercise/results.json").read_bytes()
+
+    require(hashlib.sha256(raw).hexdigest() == expected["results_sha256"], "office receipts")
+    rows = json.loads(raw)
+    fields = ["case", "osworld", "status", "reason", "exit"]
+    require(expected["columns"] == fields and
+            [[row[k] for k in fields] for row in rows] == expected["rows"], "office cases")
+    require(len(rows) == len({row["case"] for row in rows}) == 27, "office coverage")
+    require(all(row["kind"] == "synthetic" and row["work_closed"] is False
+                and row["human_accepted"] is None and row["cost"] is None
+                and row["model"] is None for row in rows), "office boundaries")
+    counts = [sum(row["status"] == label for row in rows) for label in ("PASS", "REJECT", "HOLD")]
+    require(counts == [2, 18, 7], "office outcomes")
+    print("DOCX · 27 synthetic variants / 合成变体 · PASS 2 / REJECT 18 / HOLD 7")
+    for case in ("correct", "deleted", "amount", "style_only"):
+        item = next(row for row in rows if row["case"] == case)
+        print(f"  {case}: OSWorld metric {item['osworld']} / {item['status']} ({item['reason']})")
+
+
 def main():
-    require(len(sys.argv) == 1, "no arguments expected")
+    require(sys.argv[1:] in ([], ["--office"]), "usage: reproduce.py [--office]")
     print("Synthetic only · 1 trajectory × 2 policies · NO HUMAN VALIDATION")
     raw = execute("lab", "run.py")
     require(raw == (ROOT / "lab/expected.json").read_bytes(), "trajectory replay")
@@ -77,6 +110,8 @@ def main():
         log = execute(folder, "-m", "unittest", "-v", module).decode()
         require(re.search(rf"Ran {count} tests in ", log) and log.strip().endswith("OK"), module)
         print(f"{module}: {count} OK")
+    if sys.argv[1:]:
+        audit_office()
     print("Replay matched 复现一致 · No production assurance 不作生产安全保证")
 
 
